@@ -1,29 +1,69 @@
+```markdown
 # Raphael Logo Creator
 
-## How to use
+A simple Python tool for creating a custom `logo.img` for the Xiaomi Mi 9T Pro / Redmi K20 Pro (Raphael).
 
-1. Prepare four images, one for each screen:
-   - `error.bmp`
-   - `fastboot.bmp`
-   - `lock.bmp`
-   - `unlock.bmp`
-2. Put all four images and `raphael_logo.py` together in **one folder**.
-3. Open a terminal in that folder and run:
+## Requirements
 
-   ```bash
-   py raphael_logo.py
-   ```
+- Python 3
+- Four BMP images with a resolution of **1080×2340**
+- Custom recovery or fastboot access
 
-4. The script generates a new custom `logo.img`.
-5. Flash it to your device using custom recovery or fastboot and enjoy your new splash logo.
+## Prepare Your Images
 
-## Warnings
+Place these files in the same folder as `raphael_logo.py`:
 
-1. Raphael's screen resolution is **1080x2340**, so all images must be exactly this resolution.
-2. All image files must be in **BMP** format.
-3. Try to keep image file sizes small.
-4. I am not responsible for any damage to your device. You know what you are doing.
+| File | Screen |
+|---|---|
+| `error.bmp` | Error screen |
+| `fastboot.bmp` | Fastboot screen |
+| `lock.bmp` | Locked screen |
+| `unlock.bmp` | Unlocked screen |
+
+## Create the Logo
+
+Open a terminal in the folder containing the script and images.
+
+On Windows:
+
+```bash
+py raphael_logo.py
+```
+
+On Linux or if the first command does not work:
+
+```bash
+python3 raphael_logo.py
+```
+
+The script creates a custom `logo.img` file in the same folder.
+
+## Flashing
+
+Flash the generated `logo.img` using:
+
+- Custom recovery, or
+- Fastboot:
+
+```bash
+fastboot flash logo logo.img
+```
+
+Reboot your device after flashing:
+
+```bash
+fastboot reboot
+```
+
+## Important
+
+- Every image must be exactly **1080×2340 pixels**.
+- Every image must use the **BMP** format.
+- Keep the image file sizes reasonably small.
+- Make sure the script and all four images are in the same folder.
+- Flashing at your own risk. Incorrect installation may damage or brick your device.
 
 ## Video Guide
 
-Watch the sample on Telegram: [Raphael logo guide](https://t.me/Genhodee/251887)
+Watch the [Raphael logo guide](https://t.me/Genhodee/251887) on Telegram.
+```
