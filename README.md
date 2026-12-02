@@ -65,4 +65,3 @@ fastboot reboot
 ## Video Guide
 
 Watch the [Raphael logo guide](https://t.me/Genhodee/251887) on Telegram.
-```
