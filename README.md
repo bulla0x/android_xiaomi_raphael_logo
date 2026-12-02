@@ -1,4 +1,3 @@
-```markdown
 # Raphael Logo Creator
 
 A simple Python tool for creating a custom `logo.img` for the Xiaomi Mi 9T Pro / Redmi K20 Pro (Raphael).
